@@ -1,0 +1,5 @@
+for _, obj in pairs(workspace:GetDescendants()) do
+    if obj:IsA("Part") or obj:IsA("MeshPart") then
+        obj.Anchored = false
+    end
+end
